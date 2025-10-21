@@ -1,0 +1,231 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: sticky;
+    top: 0;
+    padding: 0.5rem;
+}
+
+header .topleft-text {
+    background: -webkit-linear-gradient(30deg, green, #7eeff1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.porter {
+    font-size: 1.5rem;
+    line-height: 1;
+    display: flex;
+}
+
+.zeroseven-text{
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.menu-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.icon-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 8rem;
+}
+
+.icon-list img {
+    width: 2rem;
+    height: 2rem;
+    object-fit: cover;
+}
+
+h1 {
+    display: none;
+}
+
+.navigation-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navigation-list a {
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+.image-border {
+    position: relative;
+    display: inline-block;
+    border-radius: 50%;
+    padding: 0.25rem;
+    background: linear-gradient(45deg, green, white);
+    margin-top: 1rem;
+}
+
+.porter-robinson {
+    border-radius: 50%;
+    display: block;
+}
+
+.introduction-children, .introduction{
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.introduction-gradient {
+    background: -webkit-linear-gradient(30deg, green, #7eeff1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-me{
+    margin-top: 1rem;
+    padding: 0.5rem;
+}
+
+.about-me-child {
+    margin-top: 1rem;
+    padding: 0.5rem;
+}
+
+.htwo-padding {
+    padding: 0.5rem;
+}
+
+.paragraph-padding {
+    padding: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.length {
+    display: inline-block;
+    background-color: rgb(219, 235, 244);
+    color: rgb(24, 210, 123);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+}
+
+.bottom-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.location, .house {
+    width: 16px;
+    height: 16px;
+}
+
+.solid-line {
+    height: 4px;
+    background-color: rgb(228, 220, 220);
+    border: none;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.icon-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem; 
+    padding: 0.5rem;
+}
+
+.icon-container img{
+    max-width: 6rem;
+    height: auto;
+}   
+
+.htwo-margintop {
+    margin-top: 12rem;
+}
+
+.project-card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 0 0 5% 5%;
+    margin-right: 0.5rem;
+    margin-left: 0.5rem;
+    margin-bottom: 3rem;
+    margin-top: 1rem;
+}
+
+.card-picture {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 5% 5% 0 0;
+}
+
+.project-container-text {
+    
+}
+
+.project-link-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+}
+
+.project-link-container a {
+  display: flex;
+  align-items: center; 
+  gap: 0.5rem;         
+  color: black;
+}
+
+.sticky-paragraph-bottomscreen {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 8rem;
+}
+
+.footer-flexbox-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer {
+    margin-top: 2rem;
+    margin-bottom: 8rem;
+}
+
+@media
